@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5c0133/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5c0133/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 南華邈
+  date: '2015-08-29 00:31:41.502111'
+  source:
+    repository: kanripo
+    path: KR5c0133
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0133_000-HFL.yaml, hash: 'sha256:d55eaaad0f669b10962304bcf9ab313d331970c34ccb0d9c96b9239e6b43f0f4'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0133_000-HFL.markers.yaml, hash: 'sha256:8c2d505d19b49ed57f2a5f3fb721dc819cf6b17e3cd2b7d7d6832a59d43e3819'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0133_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 641
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:4b14111ef6b304efc910ee4cb245ec11fb367e062b42fb5a0774adf1cec3df00
